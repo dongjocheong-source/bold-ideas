@@ -1,0 +1,102 @@
+{
+  "version": "3.0",
+  "lastUpdated": "2026-07-28T14:04:41.920Z",
+  "activeFeatures": [
+    "homepage"
+  ],
+  "primaryFeature": "homepage",
+  "features": {
+    "homepage": {
+      "phase": "act",
+      "phaseNumber": 5,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-07-28T13:41:07.981Z",
+        "lastUpdated": "2026-07-28T14:04:41.917Z"
+      },
+      "previousPhase": "check",
+      "autoAdvanced": true
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-07-27T13:22:58.584Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-07-28T14:04:41.920Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-07-28T13:41:07.984Z",
+      "feature": "homepage",
+      "phase": "design",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-07-28T13:45:20.229Z",
+      "feature": "homepage",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-07-28T14:04:41.920Z",
+      "feature": "homepage",
+      "phase": "act",
+      "action": "updated"
+    }
+  ],
+  "stateMachine": {
+    "defaultWorkflow": "default",
+    "activeWorkflows": {},
+    "totalTransitions": 0
+  },
+  "automation": {
+    "globalLevel": 2,
+    "trustScore": 38,
+    "pendingApprovals": 0,
+    "lastGateResult": null
+  },
+  "team": {
+    "enabled": true,
+    "stateFile": ".bkit/runtime/agent-state.json",
+    "eventsFile": ".bkit/runtime/agent-events.jsonl"
+  },
+  "taskHistory": [
+    {
+      "taskId": "1",
+      "phase": "plan",
+      "feature": "homepage",
+      "createdAt": "2026-07-28T13:41:03.997Z"
+    },
+    {
+      "taskId": "2",
+      "phase": "design",
+      "feature": "homepage",
+      "createdAt": "2026-07-28T13:45:17.422Z"
+    },
+    {
+      "taskId": "3",
+      "phase": "do",
+      "feature": "homepage",
+      "createdAt": "2026-07-28T13:48:30.908Z"
+    },
+    {
+      "taskId": "4",
+      "phase": "check",
+      "feature": "homepage",
+      "createdAt": "2026-07-28T14:04:37.859Z"
+    },
+    {
+      "taskId": "6",
+      "phase": "report",
+      "feature": "homepage",
+      "createdAt": "2026-07-28T14:18:17.877Z"
+    }
+  ]
+}
